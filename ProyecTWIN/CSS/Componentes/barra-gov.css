@@ -1,0 +1,10 @@
+.barra-gov {
+  background: #000;
+  color: white;
+  font-size: 0.9rem;
+  padding: 5px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 32px;
+}

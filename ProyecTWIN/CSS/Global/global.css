@@ -1,0 +1,34 @@
+:root{
+/* 🎨 Paleta de colores */
+ --color-primario: #007b33;
+ --color-secundario: #004b23;
+ --color-acento: #28cf4c;
+ --color-magenta: #b31c8d;
+ --color-fondo: #f8f8f8;
+ --color-texto: #333;
+ --color-blanco: #ffffff;
+ --gradiente: linear-gradient(135deg, var(--color-magenta), var(--color-primario));
+ 
+ /* 🖋 Tipografía */
+ --fuente-base: 'Poppins', system-ui, sans-serif;
+}
+ 
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  background: var(--color-blanco);
+  color: var(--color-verde-oscuro);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}

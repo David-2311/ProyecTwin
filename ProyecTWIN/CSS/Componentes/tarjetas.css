@@ -1,0 +1,36 @@
+.paso {
+  background: #f0f0f0;
+  padding: 30px 20px;
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.paso:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.numero-paso {
+  background: var(--color-primario);
+  color: white;
+  font-size: 1.5rem;
+  width: 45px;
+  height: 45px;
+  margin: 0 auto 15px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+
+.paso h3 {
+  color: var(--color-secundario);
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.paso p {
+  color: var(--color-texto);
+  font-size: 0.95rem;
+}
